@@ -58,3 +58,20 @@ img{
     width: 440px;
     float: right;
 }
+
+table {
+    font-size: 0.9em;
+
+}
+
+table td{
+    padding: 5px;
+
+}
+
+footer{
+    text-align: center;
+    font-size: 0.9em;
+    padding: 10px;
+    background-color: #edebe9;
+}
